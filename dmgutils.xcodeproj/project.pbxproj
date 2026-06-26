@@ -1,0 +1,344 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B4B6508A2FEEBCDD0001E62F /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = B4B650892FEEBCDD0001E62F /* main.m */; };
+		B4B650A32FEEBD2B0001E62F /* DMGAttachEngine.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B650912FEEBD2B0001E62F /* DMGAttachEngine.mm */; };
+		B4B650A42FEEBD2B0001E62F /* DMGCreateEngine.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B650932FEEBD2B0001E62F /* DMGCreateEngine.mm */; };
+		B4B650A52FEEBD2B0001E62F /* DMGError.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B650952FEEBD2B0001E62F /* DMGError.mm */; };
+		B4B650A62FEEBD2B0001E62F /* DMGEventMonitor.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B650972FEEBD2B0001E62F /* DMGEventMonitor.mm */; };
+		B4B650A72FEEBD2B0001E62F /* DMGInfo.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B650992FEEBD2B0001E62F /* DMGInfo.mm */; };
+		B4B650A82FEEBD2B0001E62F /* DMGManager.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B6509B2FEEBD2B0001E62F /* DMGManager.mm */; };
+		B4B650A92FEEBD2B0001E62F /* DMGRunTask.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B6509F2FEEBD2B0001E62F /* DMGRunTask.mm */; };
+		B4B650AA2FEEBD2B0001E62F /* DMGTypes.mm in Sources */ = {isa = PBXBuildFile; fileRef = B4B650A12FEEBD2B0001E62F /* DMGTypes.mm */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		B4B650842FEEBCDD0001E62F /* CopyFiles */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = /usr/share/man/man1/;
+			dstSubfolderSpec = 0;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 1;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		B4B650862FEEBCDD0001E62F /* dmgutils */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = dmgutils; sourceTree = BUILT_PRODUCTS_DIR; };
+		B4B650892FEEBCDD0001E62F /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		B4B650902FEEBD2B0001E62F /* DMGAttachEngine.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGAttachEngine.h; sourceTree = "<group>"; };
+		B4B650912FEEBD2B0001E62F /* DMGAttachEngine.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGAttachEngine.mm; sourceTree = "<group>"; };
+		B4B650922FEEBD2B0001E62F /* DMGCreateEngine.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGCreateEngine.h; sourceTree = "<group>"; };
+		B4B650932FEEBD2B0001E62F /* DMGCreateEngine.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGCreateEngine.mm; sourceTree = "<group>"; };
+		B4B650942FEEBD2B0001E62F /* DMGError.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGError.h; sourceTree = "<group>"; };
+		B4B650952FEEBD2B0001E62F /* DMGError.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGError.mm; sourceTree = "<group>"; };
+		B4B650962FEEBD2B0001E62F /* DMGEventMonitor.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGEventMonitor.h; sourceTree = "<group>"; };
+		B4B650972FEEBD2B0001E62F /* DMGEventMonitor.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGEventMonitor.mm; sourceTree = "<group>"; };
+		B4B650982FEEBD2B0001E62F /* DMGInfo.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGInfo.h; sourceTree = "<group>"; };
+		B4B650992FEEBD2B0001E62F /* DMGInfo.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGInfo.mm; sourceTree = "<group>"; };
+		B4B6509A2FEEBD2B0001E62F /* DMGManager.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGManager.h; sourceTree = "<group>"; };
+		B4B6509B2FEEBD2B0001E62F /* DMGManager.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGManager.mm; sourceTree = "<group>"; };
+		B4B6509C2FEEBD2B0001E62F /* DMGManagerDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGManagerDelegate.h; sourceTree = "<group>"; };
+		B4B6509D2FEEBD2B0001E62F /* DMGManagerProtocol.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGManagerProtocol.h; sourceTree = "<group>"; };
+		B4B6509E2FEEBD2B0001E62F /* DMGRunTask.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGRunTask.h; sourceTree = "<group>"; };
+		B4B6509F2FEEBD2B0001E62F /* DMGRunTask.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGRunTask.mm; sourceTree = "<group>"; };
+		B4B650A02FEEBD2B0001E62F /* DMGTypes.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = DMGTypes.h; sourceTree = "<group>"; };
+		B4B650A12FEEBD2B0001E62F /* DMGTypes.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; path = DMGTypes.mm; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B4B650832FEEBCDD0001E62F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B4B6507D2FEEBCDD0001E62F = {
+			isa = PBXGroup;
+			children = (
+				B4B650A22FEEBD2B0001E62F /* dmgmanager */,
+				B4B650882FEEBCDD0001E62F /* dmgutils */,
+				B4B650872FEEBCDD0001E62F /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B4B650872FEEBCDD0001E62F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B4B650862FEEBCDD0001E62F /* dmgutils */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		B4B650882FEEBCDD0001E62F /* dmgutils */ = {
+			isa = PBXGroup;
+			children = (
+				B4B650892FEEBCDD0001E62F /* main.m */,
+			);
+			path = dmgutils;
+			sourceTree = "<group>";
+		};
+		B4B650A22FEEBD2B0001E62F /* dmgmanager */ = {
+			isa = PBXGroup;
+			children = (
+				B4B650902FEEBD2B0001E62F /* DMGAttachEngine.h */,
+				B4B650912FEEBD2B0001E62F /* DMGAttachEngine.mm */,
+				B4B650922FEEBD2B0001E62F /* DMGCreateEngine.h */,
+				B4B650932FEEBD2B0001E62F /* DMGCreateEngine.mm */,
+				B4B650942FEEBD2B0001E62F /* DMGError.h */,
+				B4B650952FEEBD2B0001E62F /* DMGError.mm */,
+				B4B650962FEEBD2B0001E62F /* DMGEventMonitor.h */,
+				B4B650972FEEBD2B0001E62F /* DMGEventMonitor.mm */,
+				B4B650982FEEBD2B0001E62F /* DMGInfo.h */,
+				B4B650992FEEBD2B0001E62F /* DMGInfo.mm */,
+				B4B6509A2FEEBD2B0001E62F /* DMGManager.h */,
+				B4B6509B2FEEBD2B0001E62F /* DMGManager.mm */,
+				B4B6509C2FEEBD2B0001E62F /* DMGManagerDelegate.h */,
+				B4B6509D2FEEBD2B0001E62F /* DMGManagerProtocol.h */,
+				B4B6509E2FEEBD2B0001E62F /* DMGRunTask.h */,
+				B4B6509F2FEEBD2B0001E62F /* DMGRunTask.mm */,
+				B4B650A02FEEBD2B0001E62F /* DMGTypes.h */,
+				B4B650A12FEEBD2B0001E62F /* DMGTypes.mm */,
+			);
+			path = dmgmanager;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B4B650852FEEBCDD0001E62F /* dmgutils */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B4B6508D2FEEBCDD0001E62F /* Build configuration list for PBXNativeTarget "dmgutils" */;
+			buildPhases = (
+				B4B650822FEEBCDD0001E62F /* Sources */,
+				B4B650832FEEBCDD0001E62F /* Frameworks */,
+				B4B650842FEEBCDD0001E62F /* CopyFiles */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = dmgutils;
+			productName = dmgutils;
+			productReference = B4B650862FEEBCDD0001E62F /* dmgutils */;
+			productType = "com.apple.product-type.tool";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B4B6507E2FEEBCDD0001E62F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					B4B650852FEEBCDD0001E62F = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = B4B650812FEEBCDD0001E62F /* Build configuration list for PBXProject "dmgutils" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B4B6507D2FEEBCDD0001E62F;
+			productRefGroup = B4B650872FEEBCDD0001E62F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B4B650852FEEBCDD0001E62F /* dmgutils */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B4B650822FEEBCDD0001E62F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B4B650A62FEEBD2B0001E62F /* DMGEventMonitor.mm in Sources */,
+				B4B6508A2FEEBCDD0001E62F /* main.m in Sources */,
+				B4B650A72FEEBD2B0001E62F /* DMGInfo.mm in Sources */,
+				B4B650A82FEEBD2B0001E62F /* DMGManager.mm in Sources */,
+				B4B650A52FEEBD2B0001E62F /* DMGError.mm in Sources */,
+				B4B650A92FEEBD2B0001E62F /* DMGRunTask.mm in Sources */,
+				B4B650A42FEEBD2B0001E62F /* DMGCreateEngine.mm in Sources */,
+				B4B650AA2FEEBD2B0001E62F /* DMGTypes.mm in Sources */,
+				B4B650A32FEEBD2B0001E62F /* DMGAttachEngine.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B4B6508B2FEEBCDD0001E62F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B4B6508C2FEEBCDD0001E62F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.5;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		B4B6508E2FEEBCDD0001E62F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		B4B6508F2FEEBCDD0001E62F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B4B650812FEEBCDD0001E62F /* Build configuration list for PBXProject "dmgutils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4B6508B2FEEBCDD0001E62F /* Debug */,
+				B4B6508C2FEEBCDD0001E62F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B4B6508D2FEEBCDD0001E62F /* Build configuration list for PBXNativeTarget "dmgutils" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B4B6508E2FEEBCDD0001E62F /* Debug */,
+				B4B6508F2FEEBCDD0001E62F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B4B6507E2FEEBCDD0001E62F /* Project object */;
+}
