@@ -173,6 +173,8 @@ static void sampleDMGErrorHandling(void) {
 
     // 典型异步回调中的错误处理
     DMGManager *mgr = [DMGManager sharedManager];
+    // 使用后台队列避免死锁
+    mgr.completionQueue = dispatch_get_global_queue(QOS_CLASS_DEFAULT, 0);
 
     dispatch_semaphore_t sem = dispatch_semaphore_create(0);
 
@@ -594,6 +596,8 @@ static void sampleDMGManagerCreate(void) {
     NSLog(@"\n========== DMGManager 创建镜像 ==========");
 
     DMGManager *mgr = [[DMGManager alloc] init];
+    // !!! 关键：不能使用主队列，否则 Wait() 会死锁
+    mgr.completionQueue = dispatch_get_global_queue(QOS_CLASS_DEFAULT, 0);
 
     NSString *outputPath = [NSTemporaryDirectory() stringByAppendingPathComponent:@"mgr_create.dmg"];
     [[NSFileManager defaultManager] removeItemAtPath:outputPath error:nil];
@@ -625,6 +629,7 @@ static void sampleDMGManagerAttach(void) {
     NSLog(@"\n========== DMGManager 挂载镜像 ==========");
 
     DMGManager *mgr = [[DMGManager alloc] init];
+    mgr.completionQueue = dispatch_get_global_queue(QOS_CLASS_DEFAULT, 0);
 
     // 先创建测试 dmg
     NSString *dmgPath = [NSTemporaryDirectory() stringByAppendingPathComponent:@"mgr_attach.dmg"];
@@ -698,6 +703,7 @@ static void sampleDMGManagerDelete(void) {
     NSLog(@"\n========== DMGManager 删除镜像 ==========");
 
     DMGManager *mgr = [[DMGManager alloc] init];
+    mgr.completionQueue = dispatch_get_global_queue(QOS_CLASS_DEFAULT, 0);
 
     // 先创建再挂载再删除
     NSString *dmgPath = [NSTemporaryDirectory() stringByAppendingPathComponent:@"mgr_delete.dmg"];
@@ -785,6 +791,7 @@ static void sampleDMGManagerDelegate(void) {
     NSLog(@"\n========== DMGManagerDelegate ==========");
 
     DMGManager *mgr = [[DMGManager alloc] init];
+    mgr.completionQueue = dispatch_get_global_queue(QOS_CLASS_DEFAULT, 0);
 
     // 设置 delegate 接收事件回调
     SampleDelegate *delegate = [[SampleDelegate alloc] init];
