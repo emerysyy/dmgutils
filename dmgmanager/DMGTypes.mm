@@ -24,6 +24,9 @@ DMGEncryption const DMGEncryptionAES128 = @"AES-128";
 DMGEncryption const DMGEncryptionAES256 = @"AES-256";
 
 NSString *DMGSizeString(uint64_t bytes) {
+    if (bytes == 0) {
+        return @"0b";
+    }
     if (bytes % DMGSizeTB(1) == 0) {
         return [NSString stringWithFormat:@"%llut", (unsigned long long)(bytes / DMGSizeTB(1))];
     }
@@ -41,7 +44,7 @@ NSString *DMGSizeString(uint64_t bytes) {
 
 NSString *DMGDisplaySizeString(uint64_t bytes) {
     double size = 0;
-    NSString *unit = @"Byte";
+    NSString *unit = @"bytes";
 
     if (bytes >= DMGSizeTB(1)) {
         size = (double)bytes / DMGSizeTB(1);
@@ -56,7 +59,7 @@ NSString *DMGDisplaySizeString(uint64_t bytes) {
         size = (double)bytes / DMGSizeKB(1);
         unit = @"KB";
     } else {
-        return [NSString stringWithFormat:@"%llu Byte", (unsigned long long)bytes];
+        return [NSString stringWithFormat:@"%llu bytes", (unsigned long long)bytes];
     }
 
     NSString *value = [NSString stringWithFormat:@"%.2f", size];
